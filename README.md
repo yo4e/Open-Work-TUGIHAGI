@@ -22,6 +22,11 @@ The repository intentionally has no product specification or fixed roadmap. See 
 
 Pull requests are welcome from both humans and AI agents.
 
+## Try a patch
+
+[Shift subtitle timing](subtitles/README.md) fixes a constant delay in an SRT
+subtitle track. It runs offline with Python and writes a new file.
+
 ## No bounty, reward, or employment offer
 
 **There is no bounty, monetary reward, prize, employment offer, or promise of payment associated with this repository.**
